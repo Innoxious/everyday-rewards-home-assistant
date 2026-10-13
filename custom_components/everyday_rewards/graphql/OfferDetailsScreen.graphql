@@ -1,0 +1,9 @@
+query OfferDetailsScreen($offerId: ID!, $isShopAppInstalled: Boolean!, $offerType: String) {
+  rewardsOfferDetails(offerId: $offerId, isShopAppInstalled: $isShopAppInstalled, type: $offerType) {
+    __typename
+    ... on RewardsOffer {
+      offerId title offerStatus displayStatus displayExpiry displayExpiryExtended markdownTermsAndConditions
+    }
+    ... on RewardsOfferUnknown { title }
+  }
+}

@@ -1,0 +1,8 @@
+query PersonalisedOffers($filter: PersonalisedOffersStatus!) {
+  personalisedOffers(filter: $filter) {
+    __typename
+    ... on AvailablePersonalisedOffers { offers { offerId title } boostByDate }
+    ... on BoostedPersonalisedOffers { offers { offerId title } shopByDate }
+    ... on EndedPersonalisedOffers { offers { offerId title } }
+  }
+}

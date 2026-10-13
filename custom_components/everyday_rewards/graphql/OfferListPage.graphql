@@ -1,0 +1,17 @@
+query OfferListPage($pageName: ID!) {
+  rewardsOffersListPage(pageName: $pageName) {
+    __typename
+    ... on RewardsOffersSection {
+      sections {
+        __typename
+        ... on StandardOffersSection { sectionId items { ...offerStatusFields } }
+        ... on ProductOffersSection { sectionId items { ...offerStatusFields } sectionCta { url } }
+      }
+      footer { cta { url } }
+    }
+    ... on RewardsEmptyPage { navigationTitle }
+  }
+}
+fragment offerStatusFields on RewardsOffer {
+  __typename offerId title offerStatus displayStatus displayExpiry displayExpiryExtended markdownTermsAndConditions
+}

@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Everyday Rewards login",
+        "description": "Open the authorize URL below in a browser and sign in. When the browser stops on the callback page, copy the complete URL from the address bar and paste it below.\n\nThe login attempt expires 600 seconds (10 minutes) after the URL is generated; if it expires, start the flow again.\n\nAuthorize URL:\n\n{authorize_url}",
+        "data": {
+          "callback": "Callback URL"
+        },
+        "data_description": {
+          "callback": "The complete final URL from the browser after signing in. It is checked once and then discarded; it is never stored or logged."
+        }
+      },
+      "replace": {
+        "title": "Replace stored Everyday Rewards session",
+        "description": "A stored Everyday Rewards session already exists on this Home Assistant instance, left behind by a previous login attempt. Continuing archives it and starts a fresh sign-in. The archived file is replaced on the next attempt."
+      }
+    },
+    "error": {
+      "invalid_callback": "The pasted value is not a valid callback URL. Paste the complete URL from the browser address bar after signing in.",
+      "wrong_callback": "The callback URL does not belong to this sign-in (address mismatch). Complete the sign-in again with the URL shown above and paste the final address.",
+      "duplicate_callback_parameter": "The callback URL repeats a parameter. Paste it exactly once, unmodified.",
+      "login_state_mismatch": "The callback URL belongs to a different login attempt (state mismatch). Start the flow again and use the URL shown in the new form.",
+      "login_issuer_mismatch": "The callback URL was issued by an unexpected sign-in service. Restart the flow.",
+      "login_refused": "The sign-in was refused by the provider. Retry the sign-in and paste the new callback URL.",
+      "missing_authorization_code": "The callback URL contains no authorization code. Complete the sign-in first and paste the final URL.",
+      "invalid_credential": "The authorization code in the callback URL is malformed. Paste the complete final URL unmodified."
+    },
+    "abort": {
+      "already_configured": "Everyday Rewards is already configured on this Home Assistant instance.",
+      "login_expired": "The login attempt expired after 600 seconds. Start the flow again to get a fresh authorize URL.",
+      "login_outcome_uncertain": "The login transaction ended in an uncertain state and cannot be resumed. Start the flow again.",
+      "auth_client_changed": "The stored login was created with a different auth client configuration. Start the flow again.",
+      "auth_client_missing": "The Everyday Rewards auth client configuration (client.json) is missing under .storage/everyday_rewards/auth/.",
+      "auth_client_invalid": "The Everyday Rewards auth client configuration is invalid.",
+      "auth_client_unavailable": "The Everyday Rewards auth client configuration could not be read.",
+      "unknown": "The login could not be completed. Review the Home Assistant log for the fixed reason code, then start the flow again.",
+      "reauth_successful": "The stored Everyday Rewards session was replaced successfully."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pending_operations": {
+        "name": "Pending operations"
+      },
+      "unconfirmed": {
+        "name": "Unconfirmed"
+      },
+      "last_check": {
+        "name": "Last check"
+      },
+      "last_outcome": {
+        "name": "Last outcome"
+      }
+    },
+    "button": {
+      "renew": {
+        "name": "Renew"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Everyday Rewards options",
+        "description": "Runtime approval gates and the check schedule. Both gates are off by default; nothing leaves this Home Assistant instance until they are enabled here.",
+        "data": {
+          "allow_activation": "Allow live activation",
+          "allow_notifications": "Allow notifications",
+          "check_times": "Check times",
+          "timezone": "Schedule timezone"
+        },
+        "data_description": {
+          "allow_activation": "Allow the integration to perform live Rewards activation checks when the schedule fires. Keep this off until you are ready for the checker to act on your account.",
+          "allow_notifications": "Create a persistent Home Assistant notification for each newly confirmed activation. Off by default; use the everyday_rewards_confirmed event in your own automation to notify a phone or another service.",
+          "check_times": "One or more local times (24-hour, HH:MM) for the read-only check. Each run is shifted by a small deterministic offset so installs do not check simultaneously.",
+          "timezone": "Timezone for the check times; defaults to Home Assistant's local timezone."
+        }
+      }
+    },
+    "error": {
+      "invalid_check_times": "Enter one or more times in 24-hour HH:MM form.",
+      "invalid_timezone": "Select a valid IANA timezone."
+    }
+  }
+}

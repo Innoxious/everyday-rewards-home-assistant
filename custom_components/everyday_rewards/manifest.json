@@ -1,0 +1,11 @@
+{
+  "domain": "everyday_rewards",
+  "name": "Everyday Rewards",
+  "codeowners": ["@Innoxious"],
+  "config_flow": true,
+  "version": "0.1.0",
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "documentation": "https://github.com/Innoxious/everyday-rewards-home-assistant",
+  "issue_tracker": "https://github.com/Innoxious/everyday-rewards-home-assistant/issues"
+}

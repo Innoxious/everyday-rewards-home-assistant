@@ -1,0 +1,7 @@
+# Services for the Everyday Rewards integration.
+check_now:
+  name: Check now
+  description: >-
+    Run one Everyday Rewards check immediately, exactly like a scheduled
+    trigger. This is read-only while "Allow live activation" is off; with the
+    option on, the check can activate eligible offers.

@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+secrets.yaml
+configuration.yaml
+*.tar.gz
+
+# Runtime state (never belongs in this repository)
+.storage/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+schedule.json
+health.json
+owned-session*
+login-intent*
+client.json
+session*.json
+
+# Logs
+*.log

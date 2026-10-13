@@ -1,0 +1,10 @@
+# Same installed bulk root/input; response minimized because reconciliation is separate.
+mutation ActivateOffers($input: ActivateOffersInput!) {
+  activateOffers(input: $input) {
+    __typename
+    ... on OfferActivation {
+      activatedOfferIds
+      activationDetails { __typename ... on ActivationDetailsError { errorMessage } }
+    }
+  }
+}

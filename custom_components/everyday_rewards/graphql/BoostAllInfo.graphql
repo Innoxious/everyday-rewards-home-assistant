@@ -1,0 +1,3 @@
+query BoostAllInfo($id: ID!) {
+  boostAllInfo(id: $id) { __typename id showButton boostingGroups badge { text } }
+}

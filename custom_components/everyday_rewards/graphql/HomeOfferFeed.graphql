@@ -1,0 +1,21 @@
+# Reduced from the installed 26.19.0 document. No inferred timestamp fields.
+query HomeOfferFeed($isShopAppInstalled: Boolean!, $isEverydayExtraHomeTabEnabled: Boolean!, $isAutoBoostFeatureEnabled: Boolean!) {
+  rewardsOfferFeed(isShopAppInstalled: $isShopAppInstalled, isEverydayExtraHomeTabEnabled: $isEverydayExtraHomeTabEnabled, isAutoBoostFeatureEnabled: $isAutoBoostFeatureEnabled) {
+    __typename
+    errorMessage { title }
+    sections {
+      __typename
+      ... on StandardOffersSection { sectionId items { ...offerStatusFields } }
+      ... on ProductOffersSection {
+        sectionId sectionCta { url }
+        items { ...offerStatusFields }
+      }
+    }
+    boostAllInfo { id showButton boostingGroups badge { text } }
+  }
+}
+fragment offerStatusFields on RewardsOffer {
+  __typename offerId title offerStatus displayStatus displayExpiry displayExpiryExtended
+  markdownTermsAndConditions
+  offerListCta { cta { url } }
+}
