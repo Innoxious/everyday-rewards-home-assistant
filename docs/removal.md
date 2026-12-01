@@ -26,8 +26,9 @@ remove it.
 ## Full removal (recommended when you are done)
 
 1. Delete the config entry in Home Assistant (if still present).
-2. Remove the integration code:
-   `/config/custom_components/everyday_rewards` (or uninstall via HACS).
+2. Uninstall the integration through Marketplace or HACS if it manages the
+   installation. For a manual installation, remove
+   `/config/custom_components/everyday_rewards`.
 3. Remove the runtime storage over SSH or the File Editor add-on:
 
    ```sh

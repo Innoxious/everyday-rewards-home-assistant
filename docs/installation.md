@@ -11,7 +11,20 @@
   paste-the-callback-URL flow: Home Assistant shows an authorize URL, you sign
   in on the provider's page, and you paste the final address back.
 
-## HACS installation
+## Marketplace installation (Home Assistant 2026.11 or newer)
+
+1. Open **Settings → Marketplace → Add from link**.
+2. Connect GitHub if prompted, then enter
+   `https://github.com/Innoxious/everyday-rewards-home-assistant`.
+3. Open **Everyday Rewards**, select **Install**, and restart Home Assistant if
+   prompted.
+4. Follow the setup steps below if this is your first installation.
+
+To move a manual installation to Marketplace, follow the same steps and keep
+your existing Everyday Rewards entry. Marketplace installs the release in place,
+and Home Assistant reuses the entry and locally stored session.
+
+## HACS installation (Home Assistant 2026.10)
 
 1. HACS → three-dot menu → **Custom repositories**.
 2. Add `https://github.com/Innoxious/everyday-rewards-home-assistant` with
@@ -53,6 +66,7 @@
 
 ## Updating
 
+- Marketplace: install the update in Home Assistant and restart when prompted.
 - Manual: replace `custom_components/everyday_rewards` with the new release and
   restart Home Assistant. The stored session under
   `.storage/everyday_rewards/` is preserved; you normally do not need to log in

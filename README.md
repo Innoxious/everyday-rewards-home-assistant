@@ -6,7 +6,8 @@ It signs in to the same mobile Rewards API the phone app uses, checks your offer
 on a schedule, and can optionally activate eligible offers for you.
 
 **Current release: [v1.0.0](https://github.com/Innoxious/everyday-rewards-home-assistant/releases/tag/v1.0.0).**
-Install it as a HACS custom repository or from a GitHub release archive.
+Install it from the built-in Home Assistant Marketplace, HACS on Home Assistant
+2026.10, or a GitHub release archive.
 
 > **Honest summary.** This integration is built on a private mobile API and
 > static constants extracted from the Rewards app. It is **NZ-only**, it is
@@ -43,7 +44,10 @@ Install it as a HACS custom repository or from a GitHub release archive.
 
 ## Installation
 
-See [docs/installation.md](docs/installation.md) for HACS and manual installation steps.
+On Home Assistant **2026.11 or newer**, open **Settings → Marketplace → Add from
+link** and enter `https://github.com/Innoxious/everyday-rewards-home-assistant`.
+Open **Everyday Rewards** and select **Install**. See the
+[installation guide](docs/installation.md) for setup and other installation methods.
 
 ## Configuration
 
