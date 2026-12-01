@@ -8,6 +8,9 @@ or any of their subsidiaries. "Everyday Rewards", "Woolworths" and related
 marks belong to their respective owners and are used only to describe
 compatibility.
 
+The brand images come from the [Everyday Rewards NZ site icon](https://www.everydayrewards.co.nz/assets/icons/apple-touch-icon.png?v=1)
+and the [Everyday Rewards site logo](https://s7ap1.scene7.com/is/image/edrEverydayProd/rewards-logo-header-d?fmt=png-alpha&wid=768).
+
 ## Terms-of-service stance (owner's position)
 
 - This integration is intended for **personal use on the user's own Rewards

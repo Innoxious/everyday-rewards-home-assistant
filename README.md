@@ -5,7 +5,7 @@ A Home Assistant custom integration for
 It signs in to the same mobile Rewards API the phone app uses, checks your offers
 on a schedule, and can optionally activate eligible offers for you.
 
-**Current release: [v1.0.0](https://github.com/Innoxious/everyday-rewards-home-assistant/releases/tag/v1.0.0).**
+**Current release: [v1.0.1](https://github.com/Innoxious/everyday-rewards-home-assistant/releases/tag/v1.0.1).**
 Install it from the built-in Home Assistant Marketplace, HACS on Home Assistant
 2026.10, or a GitHub release archive.
 
