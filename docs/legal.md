@@ -40,16 +40,12 @@ compatibility.
 The static client id, callback URI, contract name and request headers under
 `custom_components/everyday_rewards/client_defaults.py` are constants extracted
 from the publicly distributed mobile app. They are required for any client to
-speak the mobile API and are not user secrets. This repository is private; a
-decision to publish those constants as part of a public repository, and under
-which license, is deferred to the planned public flip.
+speak the mobile API. Each user signs in with their own account to obtain
+their session credentials.
 
 ## License
 
-**No license is granted for v0.1.0.** The repository is private and the source
-is not licensed for redistribution or reuse. A license (or an explicit
-all-rights-reserved stance) will be published before the repository visibility
-flips.
+All rights reserved for this project's source code.
 
 ## No warranty
 

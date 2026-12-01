@@ -3,7 +3,7 @@
   "name": "Everyday Rewards",
   "codeowners": ["@Innoxious"],
   "config_flow": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "requirements": [],
   "iot_class": "cloud_polling",
   "documentation": "https://github.com/Innoxious/everyday-rewards-home-assistant",

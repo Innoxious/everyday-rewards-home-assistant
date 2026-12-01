@@ -183,7 +183,7 @@ a bug — see [Limitations](limitations.md).
 Capture, from a run that failed:
 
 1. the fixed reason code (sensor/log/diagnostics),
-2. Home Assistant version and integration version (`v0.1.0`),
+2. Home Assistant version and installed integration version,
 3. whether "Allow live activation" was on.
 
 Open an issue at `https://github.com/Innoxious/everyday-rewards-home-assistant/issues`,

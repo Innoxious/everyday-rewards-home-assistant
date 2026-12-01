@@ -1,14 +1,12 @@
 # Everyday Rewards for Home Assistant
 
-A private, standalone Home Assistant custom integration for
+A Home Assistant custom integration for
 [Everyday Rewards](https://www.everydayrewards.co.nz/) (Woolworths New Zealand).
 It signs in to the same mobile Rewards API the phone app uses, checks your offers
 on a schedule, and can optionally activate eligible offers for you.
 
-**Status: v0.1.0, private repository.** HACS does not support private
-repositories; use [manual installation](docs/installation.md) while this
-repository is private. `hacs.json` and the HACS-ready layout are already in
-place for the planned public flip.
+**Current release: [v1.0.0](https://github.com/Innoxious/everyday-rewards-home-assistant/releases/tag/v1.0.0).**
+Install it as a HACS custom repository or from a GitHub release archive.
 
 > **Honest summary.** This integration is built on a private mobile API and
 > static constants extracted from the Rewards app. It is **NZ-only**, it is
@@ -45,8 +43,7 @@ place for the planned public flip.
 
 ## Installation
 
-See [docs/installation.md](docs/installation.md) for the manual installation
-steps (private repository) and the future HACS procedure.
+See [docs/installation.md](docs/installation.md) for HACS and manual installation steps.
 
 ## Configuration
 
@@ -65,15 +62,6 @@ The integration deliberately fails with fixed reason codes and never logs
 account data. See [docs/troubleshooting.md](docs/troubleshooting.md) for the
 reason-code tables and the recovery for each.
 
-## Screenshots
-
-> **PLACEHOLDER — deferred to the public flip.**
-> Screenshots of the login form and the dashboard card were not captured during
-> packaging (v0.1.0) because no authenticated Home Assistant frontend session
-> was used. HACS does not require screenshots; the public release should add
-> `docs/images/login-form.png` and `docs/images/dashboard-card.png` before the
-> repository visibility flips.
-
 ## Repository layout
 
 ```text
@@ -88,7 +76,7 @@ repository; this repository is the distribution artifact. The test suite
 (136 offline tests and 89 HA-side tests) is deliberately **not** shipped in the
 component tree: HACS would deploy every file under
 `custom_components/everyday_rewards/`, and the suite is dev-only. The suite
-stays with the development source and will be mirrored here at the public flip.
+stays with the development source.
 `custom_components/everyday_rewards/DIFF.md` records the (few) deviations from
 the development library copy, and `custom_components/everyday_rewards/LIVE-SMOKE.md`
 is the manual smoke checklist.
@@ -102,6 +90,4 @@ session is retained.
 
 ## License
 
-No license has been granted yet: this repository is private and v0.1.0 is not
-licensed for redistribution. Licensing will be decided before the public flip.
-See [docs/legal.md](docs/legal.md).
+All rights reserved. See [docs/legal.md](docs/legal.md).

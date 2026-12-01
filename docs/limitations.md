@@ -74,10 +74,6 @@ For this integration specifically:
 - The automated test suites are intentionally **not** part of this
   distribution repository (they live with the development source; see the
   README). HACS installs only the integration tree.
-- The public flip, a fresh-HACS-install rehearsal, a scratch-instance removal
-  rehearsal and repository screenshots are deferred; see the development
-  project's progress ledger. This repository is private while that work is
-  pending.
 
 ## No warranty
 

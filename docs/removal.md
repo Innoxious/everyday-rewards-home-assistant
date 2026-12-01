@@ -27,8 +27,7 @@ remove it.
 
 1. Delete the config entry in Home Assistant (if still present).
 2. Remove the integration code:
-   `/config/custom_components/everyday_rewards` (or uninstall via HACS after
-   the public flip).
+   `/config/custom_components/everyday_rewards` (or uninstall via HACS).
 3. Remove the runtime storage over SSH or the File Editor add-on:
 
    ```sh
